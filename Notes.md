@@ -1,5 +1,9 @@
-Combining Bootstrap and Font-awesome
+- https://github.com/dominikwilkowski/grunt-css-purge/blob/master/tasks/css_purge.js
+- https://github.com/gruntjs/grunt-contrib-cssmin/blob/master/Gruntfile.js
+- https://github.com/nDmitry/grunt-postcss/blob/master/tasks/postcss.js
 
+
+Combining Bootstrap and Font-awesome
 
 https://github.com/davidtucker/grunt-line-remover
 regular expression without 
